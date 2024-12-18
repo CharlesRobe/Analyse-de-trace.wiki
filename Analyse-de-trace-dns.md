@@ -1,4 +1,4 @@
-# Rapport d’analyse DNS : fonctionnement et explication de la trame 
+# Rapport d’analyse DNS : fonctionnement et explication de la trame
 # Image de l'échange analysé
 ![Capture d'écran 2024-12-18 133538](https://github.com/user-attachments/assets/42139f6b-91cf-4b98-a0d6-ba486bd74fe8)
 
