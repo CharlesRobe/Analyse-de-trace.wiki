@@ -1,5 +1,5 @@
 
-# Rapport d’analyse HTTP : fonctionnement et explication de la trame
+# Rapport d’analyse HTTP : fonctionnement et explication de la trame 
 
 # Image de l'échange analysé
 ![Capture d'écran 2024-12-18 155349](https://github.com/user-attachments/assets/e6955618-0cb7-4a13-8c82-afe1c601e787)
