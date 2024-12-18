@@ -1,5 +1,5 @@
 
-# Rapport d’analyse HTTP/3 : fonctionnement et explication de la trame QUIC 
+# Rapport d’analyse HTTP/3 : fonctionnement et explication de la trame QUIC  
 
 # Image de l'échange analysé
 
