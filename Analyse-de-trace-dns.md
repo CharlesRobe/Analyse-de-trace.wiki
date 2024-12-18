@@ -53,4 +53,3 @@ La trace montre un échange classique DNS. Voici les niveaux hiérarchiques d’
 3. **OPT Record** : Utilisé pour EDNS (Extension Mechanisms for DNS) pour les fonctionnalités avancées.
 4. **NS Record (non visible ici mais habituel)** : Indique les serveurs autoritaires pour une zone donnée.
 
----
