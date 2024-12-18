@@ -1,7 +1,6 @@
 
 # Rapport comparaison entre http1.1 et http3 (quic) 
 
-
 ## 1. Présentation des protocoles
 
 ### HTTP/1.1 (avec TCP)
